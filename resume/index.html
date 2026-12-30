@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio, resume, and bio-data website of Yashaswini H C, Computer Science and Engineering student at Brindavan College of Engineering, Bengaluru.">
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="site-brand" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">YH</span>
+        <span class="brand-text">My Personal Portfolio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Welcome to My Portfolio</p>
+          <h1>Hello, I'm Yashaswini H C</h1>
+          <p class="hero-subtitle">Computer Science and Engineering Student</p>
+          <p class="hero-description">
+            I am pursuing a Bachelor of Engineering in Computer Science and Engineering at
+            Brindavan College of Engineering, affiliated with Visvesvaraya Technological University (VTU),
+            Bengaluru. I enjoy building clean, dependable web applications and strengthening my
+            foundations in programming, software development, and full-stack engineering.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="resume.html">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+              <span>View My Resume</span>
+            </a>
+            <a class="btn btn-secondary" href="biodata.html">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span>View My Bio-Data</span>
+            </a>
+          </div>
+          <ul class="hero-meta" aria-label="Quick profile details">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Bengaluru, Karnataka</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>B.E. CSE &middot; VTU</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="profile-frame">
+            <img
+              src="assets/profile-placeholder.png"
+              alt="Placeholder profile avatar for Yashaswini H C"
+              width="300"
+              height="300"
+            >
+          </div>
+          <figcaption class="visually-hidden">Profile image placeholder for Yashaswini H C (replaceable at assets/profile-placeholder.png).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="page-section surface-alt" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-eyebrow">Focus Areas</p>
+          <h2 id="interests-heading">Technical Interests</h2>
+          <p>
+            Areas of computer science and software engineering that I am actively studying and exploring.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              Creating responsive, accessible, and well-structured web pages using semantic HTML5,
+              modern CSS3, and vanilla JavaScript.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Software Development</h3>
+            <p>
+              Strengthening core problem-solving skills, data structures, and programming fundamentals
+              using C, C++, and Python.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>Backend Development</h3>
+            <p>
+              Learning how server-side logic, APIs, and databases work together to power reliable
+              and maintainable applications.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>Full-Stack Development</h3>
+            <p>
+              Understanding the complete web application lifecycle, from intuitive user interfaces
+              to application architecture and deployment.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="skills-snapshot-heading">
+      <div class="container">
+        <div class="snapshot-card">
+          <div class="snapshot-copy">
+            <h2 id="skills-snapshot-heading">Core Technical Foundation</h2>
+            <p>
+              Explore my complete academic profile, skills, and downloadable resume, or get in touch
+              through the contact page.
+            </p>
+            <ul class="chip-list" aria-label="Technical skills">
+              <li class="chip">C</li>
+              <li class="chip">C++</li>
+              <li class="chip">Python</li>
+              <li class="chip">HTML</li>
+              <li class="chip">CSS</li>
+              <li class="chip">JavaScript</li>
+            </ul>
+          </div>
+          <div class="snapshot-action">
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Yashaswini H C</p>
+        <p class="footer-email">
+          <a href="mailto:yashaswinihc@gmail.com">yashaswinihc@gmail.com</a>
+        </p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-Data</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">
+        &copy; <span class="current-year">2026</span> Yashaswini H C. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <button
+    type="button"
+    id="scroll-to-top"
+    class="scroll-to-top"
+    aria-label="Scroll back to top"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+</body>
+</html>
